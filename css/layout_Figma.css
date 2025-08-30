@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(56, 206, 211);
+}
+.menu{
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: stretch;
+}
+.one{
+    height: 80px;
+    width: 100px;
+}
+.four{
+    height: 80px;
+    width: 400px;
+    background-color: rgb(94, 233, 203);
+    text-align: center;
+    font-size: 25px;
+    line-height: 80px;
+    color: black;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    display: block;
+}
+.two{
+    background-color: rgb(51, 126, 33);
+    height: 80px;
+    width: 1500px;
+}
+.two ul{
+    margin: 0 auto;
+    width: 60%;
+}
+.two ul li{
+    float: left;
+    position: relative;
+}
+.two ul li a{
+    color: white;
+    padding: 0px 50px;
+    text-transform: capitalize;
+    line-height: 80px;
+    display: block;
+}
+.three{
+    height: 80px;
+    width: 100px;
+    background-color: yellowgreen;
+}
+.btn{
+    background-color: brown;
+    padding: 10px 10px;
+    height: 50px;
+    width: 80px;
+    border-radius: 5px;
+    margin: 15px 0;
+}
+.btn a{
+    color: white;
+    font-size: 20px;
+}
+.btn:hover{
+    background-color: white;
+    color: black;
+}
+.btn a:hover{
+    color: black;
+}
+.cover{
+    width: 500px;
+    height: 500px;
+    display: flex;
+    align-items: center;
+}
+.five{
+    margin: auto;
+    margin-top: 200px;
+    margin-left: 200px;
+}
+.six{
+    margin: auto;
+    margin-top: 200px;
+    margin-left: 300px;
+}
